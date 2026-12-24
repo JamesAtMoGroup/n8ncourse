@@ -29,7 +29,7 @@ repo-root/
 
 ## 登入機制
 - 使用者輸入 Email
-- 呼叫 POST https://crm-note-tool.deploy.ai-go.app/api/course-login
+- 呼叫 POST https://crm-note-tool.mogroup.ai-go.app/api/course-login
 - Body: { "email": "..." }
 - 成功 → 存 localStorage key: `aischool_user` → redirect index.html
 - 失敗 → 顯示錯誤提示
