@@ -5,7 +5,7 @@
 - n8ncourse/ 內的現有頁面設計不得更動
 - Session 一律使用 localStorage，key: `aischool_user`
 - 不使用 Supabase
-- 所有 API 呼叫走 crm-note-tool.deploy.ai-go.app
+- 所有 API 呼叫走 crm-note-tool.mogroup.ai-go.app
 
 ## 內容規則
 - Hero 區塊禁止：meta tag badges、上一堂/下一堂導航、頁尾 callout 導航

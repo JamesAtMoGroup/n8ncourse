@@ -68,7 +68,7 @@ Old Zeabur site `n8ncourse.zeabur.app` was suspended on 2026-11-02 (moved to AI 
 
 ## Auth
 
-- Login: `POST https://crm-note-tool.deploy.ai-go.app/api/course-login { email }` (public; brand fixed to aischool, allowed origins set in crm_note_tool)
+- Login: `POST https://crm-note-tool.mogroup.ai-go.app/api/course-login { email }` (public; brand fixed to aischool, allowed origins set in crm_note_tool)
 - Session: `localStorage` key `aischool_user` = `{ email, name }`
 - **NO Supabase anywhere** — lecture pages use localStorage only
 - Login redirects to `./` (portal) after success

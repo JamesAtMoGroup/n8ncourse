@@ -2,7 +2,7 @@
 
 ## 技術棧
 - **Frontend**: 純 HTML / CSS / Vanilla JS（無 framework）
-- **Auth**: Kolable GraphQL API via crm-note-tool.deploy.ai-go.app
+- **Auth**: Kolable GraphQL API via crm-note-tool.mogroup.ai-go.app
 - **Session**: localStorage（key: aischool_user）
 - **Font**: Google Fonts — Noto Sans TC
 - **Deploy**: AI GO Hosted App（靜態 HTML，slug `n8ncourse`）；推 main 不會自動部署
@@ -10,7 +10,7 @@
 
 ## Kolable API
 - Auth token: POST https://api.kolable.app/api/v1/auth/token
-- Course login: POST https://crm-note-tool.deploy.ai-go.app/api/course-login
+- Course login: POST https://crm-note-tool.mogroup.ai-go.app/api/course-login
   - Body: { email }
   - Success: { success: true }（不回姓名，localStorage 的 name 存 email 的 @ 前段）
   - Fail: { success: false }
